@@ -51,4 +51,3 @@ O script [`protecao_integridade.py`](./protecao_integridade.py) implementa um **
 ```bash
 python protecao_integridade.py
 ```
-
